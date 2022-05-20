@@ -24,6 +24,18 @@
 
 8. Then a button will appear that says ``push``. Push finalizes all of your changes to the repository online.
 
+### Around the GitHub Page
+
+* ``Code`` tab is where all files are stored. README.md has a description about the repository and what it does.
+
+* ``Issues`` tab is where we can put tasks. Essentially each issue is a task and we can order them according to priority
+
+* ``Pull requests``, ``Security``, ``Insights``, and ``Actions`` can be ignored.
+
+* ``Projects`` is another tab we can use to organize tasks. 
+
+* ``Wiki`` is where this page is located. We can document all resources and links we find in the wiki so that if anyone to view or project they can know where to get started and places they can learn more.
+
 ### Notes
 
 * **All commits are permanent** and will destroy any copies of the files on the repository so make sure that each commit you do will not be destructive to the project. 
@@ -31,6 +43,8 @@
 * If someone has committed something to the main branch and you would like to receive that change on you local computer, then click the ``Fetch from origin`` button and your local files will be changed to have the most recent code. If you have already made some changes and the code getting changed from the fetch conflicts then it will warn you and ask you if you want to change those files.
 
 ![image](https://user-images.githubusercontent.com/89094185/169602390-c7c96d93-952b-4ddf-a5a3-075b7294fc4e.png)
+
+* I forgot to talk about branches. There is the main branch which we only want to change and merge when we are sure the code works without a doubt. There is a development branch which we can change when we want to test a new feature(like the avoidance algorithm or something else). Any other change you want to make you should make a new branch and commit all your changes to that branch not the main branch or the development branch. 
 
 
 
